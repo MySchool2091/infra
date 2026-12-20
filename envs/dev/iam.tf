@@ -1,5 +1,5 @@
 
-# Create an IAM role:
+# Create an IAM role: 
 
 resource "aws_iam_role" "ebs_csi" {
   name = "ebs-csi-role"
